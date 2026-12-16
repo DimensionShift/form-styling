@@ -54,7 +54,7 @@ nav a:hover {
     padding: 20px;
     margin: 250px auto;
     margin-bottom: 32.2vh;
-    max-width: 500px;
+    max-width: 750px;
     border-radius: 8px;
     display: flex;
     box-shadow: 2px 1px 15px #87cc67;
@@ -76,6 +76,7 @@ nav a:hover {
     font-size: 18px;
     color: #848484;
     line-height: 1.6;
+    width: 750px;
 }
 
 /* Footer Style */
